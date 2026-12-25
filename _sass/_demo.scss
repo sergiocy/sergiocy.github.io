@@ -1,6 +1,9 @@
 .page[demo] {
     .left {
         width: 100%;
+        ul li {
+            color: #333;
+        }
         a {
             color: #4d6dad;
             transition: 0.5s ease;

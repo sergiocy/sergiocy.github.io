@@ -14,25 +14,33 @@ type: page
 Zaragoza, Spain · [linkedin.com/in/sergiocordoba](https://www.linkedin.com/in/sergiocordoba)
 
 ## Summary
+{: style="font-size: 20px;"}
 
 Senior data scientist and ML engineer with a background in mathematics and physics and 10 years taking machine learning and AI from business problem to production, mainly in a high-scale airline. I frame the use case with stakeholders, choose a simple and maintainable approach, deploy it and track it with business KPIs.
 
 ## Languages
+{: style="font-size: 20px;"}
 
 Spanish (native), English (professional), French (basic)
 
 ## Skills
+{: style="font-size: 20px;"}
 
-Python, SQL, R, PySpark, scikit-learn, XGBoost, LightGBM, classification, regression, clustering, time series, optimization, A/B testing, price elasticity, RAG, LLMs, agentic AI, embeddings, Azure OpenAI, AWS (SageMaker, Lambda, Redshift, S3, EMR), Azure (AI Search, Blob Storage), GCP (BigQuery, Cloud Functions), Google Analytics (GA4), Docker, Airflow, MLflow, ONNX, FastAPI, REST APIs, Git, pytest, Grafana, Datadog, use case definition, stakeholder management, business KPIs, mentoring, code review, Scrum
+{% assign skills = "Python:3, SQL:3, R:2, PySpark:2, scikit-learn:2, XGBoost:3, LightGBM:1, classification:2, regression:2, clustering:2, time series:1, optimization:2, A/B testing:2, price elasticity:1, RAG:3, LLMs:3, agentic AI:2, embeddings:2, Azure OpenAI:2, AWS:3, SageMaker:2, Lambda:1, Redshift:2, S3:1, EMR:1, Azure:2, AI Search:1, Blob Storage:1, GCP:1, BigQuery:1, Cloud Functions:1, Google Analytics (GA4):1, Docker:2, Airflow:3, MLflow:2, ONNX:1, FastAPI:2, REST APIs:1, Git:1, pytest:1, Grafana:1, Datadog:1, use case definition:2, stakeholder management:3, business KPIs:3, mentoring:1, code review:1, Scrum:1" | split: ", " %}
+
+<p style="line-height: 1.9;">
+{% for item in skills %}{% assign s = item | split: ":" %}{% case s[1] %}{% when "3" %}{% assign look = "font-size: 17pt; color: #000;" %}{% when "2" %}{% assign look = "font-size: 13pt; color: #444;" %}{% else %}{% assign look = "font-size: 10.5pt; color: #707070;" %}{% endcase %}<span style="white-space: nowrap; margin-right: 10px; {{ look }}">{{ s[0] }}</span> {% endfor %}
+</p>
 
 ## Education
+{: style="font-size: 20px;"}
 
 - Postgraduate Diploma in Advanced Methods in Applied Statistics, UNED (2017)
 - MSc in Mathematical Modelling and Research, Statistics and Computing, University of Zaragoza (2015). Thesis: TEM micrograph modelling
 - Postgraduate Diploma in Microsystems and Smart Instrumentation, University of Zaragoza (2013). Thesis: Geiger counter calibration
 - MSc in Physics (5-year degree), University of Zaragoza (2013)
 
----
+<hr style="border: 0; border-top: 2px solid #999;">
 
 ## Experience
 
