@@ -36,9 +36,6 @@ layout: default
         </ul>
 
         {% assign presentation = site.posts | where: "title", "About my expertise..." | first %}
-        <hr>
-        <h1>{{ presentation.title }}</h1>
-        <hr>
         <article>{{ presentation.content }}</article>
 
 

@@ -48,7 +48,7 @@ Spanish (native), English (professional), French (basic)
 
 *Mexico City, Mexico (Remote) · Apr 2026 – Jul 2026*
 
-- Agentic AI pilot for Coca-Cola, with a distributed team in Spain and Latin America, tested live by business users (Python, OpenAI, FastAPI, Streamlit, Docker, Railway). Migrated a second pilot, for OXXO, to Railway.
+- Agentic AI pilot for a consumer goods multinational, with a distributed team in Spain and Latin America, tested live by business users (Python, OpenAI, FastAPI, Streamlit, Docker, Railway). Migrated a second client's pilot to Railway.
 
 ### Senior Data Scientist, Vueling Airlines (via KnowMadMood)
 
@@ -73,7 +73,7 @@ Research on word embeddings and their compositionality (Python, gensim, word2vec
 
 *Zaragoza, Spain · 2016 – 2018*
 
-Search engines in production for a government client and Ibercaja (Java, Elasticsearch); graph databases.
+Search engines in production for a government client and a bank (Java, Elasticsearch); graph databases.
 
 ### BI Consultant, Banco Sabadell (via Innova TSN)
 
