@@ -1,6 +1,7 @@
 ---
 layout: demo
 title: CV
+hide_title: true
 permalink: /about/
 icon: pencil-square
 type: page
